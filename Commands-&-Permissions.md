@@ -14,7 +14,7 @@
 
 # Permissions
 
-### Commands
+### Admin
 * **`jep.commands.admin`** Gives access to all JoinEventsPro commands
 
 ### Join Events
